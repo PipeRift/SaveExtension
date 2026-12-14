@@ -277,7 +277,7 @@ UE::Tasks::TTask<bool> FSEFileHelpers::SaveFile(
 
 
 USaveSlot* FSEFileHelpers::LoadFileSync(
-	FStringView SlotName, USaveSlot* SlotHint, bool bLoadData, const USaveManager* Manager)
+	FString SlotName, USaveSlot* SlotHint, bool bLoadData, const USaveManager* Manager)
 {
 	TRACE_CPUPROFILER_EVENT_SCOPE(FSEFileHelpers::LoadFileSync);
 	if (SlotName.IsEmpty() && SlotHint)

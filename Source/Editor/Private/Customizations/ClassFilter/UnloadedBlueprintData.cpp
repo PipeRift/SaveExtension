@@ -1,6 +1,7 @@
 // Copyright 1998-2019 Epic Games, Inc. All Rights Reserved.
 
 #include "UnloadedBlueprintData.h"
+
 #include "Engine/BlueprintGeneratedClass.h"
 
 
@@ -122,16 +123,6 @@ TSharedPtr<FString> FUnloadedBlueprintData::GetClassName() const
 {
 	// Not Implemented
 	return TSharedPtr<FString>();
-}
-
-FName FUnloadedBlueprintData::GetClassPath() const
-{
-	if (ClassViewerNode.IsValid())
-	{
-		return FName(*ClassViewerNode.Pin()->ClassPath.ToString());
-	}
-
-	return FName();
 }
 
 FTopLevelAssetPath FUnloadedBlueprintData::GetClassPathName() const

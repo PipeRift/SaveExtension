@@ -1,10 +1,11 @@
 // Copyright 1998-2019 Epic Games, Inc. All Rights Reserved.
 #pragma once
 
-#include "CoreMinimal.h"
-#include "Editor/ClassViewer/Private/ClassViewerNode.h"
 #include "ClassFilterNode.h"
+
 #include <ClassViewerFilter.h>
+#include <CoreMinimal.h>
+#include <Editor/ClassViewer/Private/ClassViewerNode.h>
 
 
 // Slightly modified version of Engine's FUnloadedBlueprintData. It is private.
@@ -37,9 +38,6 @@ public:
 		return bNormalBlueprintType;
 	}
 	virtual TSharedPtr<FString> GetClassName() const override;
-
-	UE_DEPRECATED(5.1, "Class names are now represented by path names. Please use GetClassPathName.")
-	virtual FName GetClassPath() const override;
 
 	virtual FTopLevelAssetPath GetClassPathName() const override;
 
