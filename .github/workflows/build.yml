@@ -19,7 +19,7 @@ jobs:
       matrix:
         config: [Release]
         os: [Windows, Linux]
-        version: [ "5.3" ]
+        version: [ "5.9" ]
 
     steps:
       - name: Checkout
