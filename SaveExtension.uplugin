@@ -19,7 +19,7 @@
             "Name": "SaveExtension",
             "Type": "Runtime",
             "LoadingPhase": "PreDefault",
-            "WhitelistPlatforms": [
+            "PlatformAllowList": [
                 "Win64",
                 "Mac",
                 "IOS",
@@ -31,7 +31,7 @@
             "Name": "SaveExtensionEditor",
             "Type": "Editor",
             "LoadingPhase": "PostEngineInit",
-            "WhitelistPlatforms": [
+            "PlatformAllowList": [
                 "Win64",
                 "Mac",
                 "IOS",
@@ -43,7 +43,7 @@
             "Name": "SaveExtensionTest",
             "Type": "DeveloperTool",
             "LoadingPhase": "PreDefault",
-            "WhitelistPlatforms": [
+            "PlatformAllowList": [
                 "Win64",
                 "Linux",
                 "Mac"
